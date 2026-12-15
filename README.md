@@ -81,3 +81,10 @@ npx -y http-server C:/Users/gilau/Documents/pro-event -p 8177 -c-1
 - 새 글: `node scripts/blog-plan.mjs` 로 주제 고르기 → 글 JSON 작성 → `node scripts/blog-check.mjs --new <파일>` 통과 → 빌드.
 - 블로그 머리글 · 바닥글 · robots(noindex)는 `index.html` 에서 빌려 온다. 대문 메뉴를 고치면 `python tools/make_pages.py` 와 `node scripts/build-blog.mjs` 를 둘 다 다시 돌린다.
 - 검색 등록 전이라 네이버 · IndexNow 알림은 하지 않았다.
+
+## 검색 공개 · 대표 주소 (2026-12-15)
+
+- 형님 지시로 검색 공개. 대문 `index.html` 의 robots 를 `index,follow` 로 바꿨고, 대문 머리를 빌려 쓰는 행사 이야기 · 지역 · 블로그도 같이 공개된다. 계약서 · 명세서 · 사진 올리기 · 일정 · 문서함은 계속 noindex.
+- 대표 주소는 `https://pro-sound.co.kr` (www 는 여기로 넘어온다). canonical · og · sitemap · robots · llms.txt · rss · 서류 화면 · `tools/make_pages.py`(BASE) · `tools/port_docs.py`(HOME) · `scripts/build-blog.mjs`(SITE) 모두 이 주소.
+- 대문에 canonical · og:url · 회사 정보(LocalBusiness JSON-LD)를 넣었다. 생성기는 대문에 canonical 이 있으면 자리를 새로 만들지 않는다.
+- 네이버 서치어드바이저 · 구글 서치콘솔 등록은 소유확인 태그를 받으면.

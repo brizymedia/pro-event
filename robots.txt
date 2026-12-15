@@ -1,5 +1,4 @@
-# 전용 도메인을 연결하면 그때부터 쓰인다(지금 주소 brizymedia.github.io/pro-event/ 아래에서는 검색 로봇이 읽지 않음).
-# 도메인이 정해지면 아래 Sitemap 주소도 새 도메인으로 바꿀 것.
+# 대표님 전용 업무 화면은 검색에 나오지 않게 한다.
 User-agent: *
 Allow: /
 Disallow: /contract.html
@@ -8,4 +7,4 @@ Disallow: /upload.html
 Disallow: /schedule.html
 Disallow: /office.html
 
-Sitemap: https://brizymedia.github.io/pro-event/sitemap.xml
+Sitemap: https://pro-sound.co.kr/sitemap.xml

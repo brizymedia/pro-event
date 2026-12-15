@@ -1,6 +1,6 @@
 # 프로이벤트 블로그 작업 설명서
 
-프로이벤트 홈페이지(지금 주소 https://brizymedia.github.io/pro-event/ — 아직 검색 차단 noindex 시안)의 **행사 준비 블로그**(`blog/`)에 지역별 정보 글을 올릴 때 따르는 규칙이다. HD기획 `_blog/GUIDE.md`(큰길이벤트기획 원본)를 프로이벤트에 맞게 옮겼다. 사람이 고칠 때도 이 문서를 먼저 고친다.
+프로이벤트 홈페이지(지금 주소 https://pro-sound.co.kr/ — 아직 검색 차단 noindex 시안)의 **행사 준비 블로그**(`blog/`)에 지역별 정보 글을 올릴 때 따르는 규칙이다. HD기획 `_blog/GUIDE.md`(큰길이벤트기획 원본)를 프로이벤트에 맞게 옮겼다. 사람이 고칠 때도 이 문서를 먼저 고친다.
 
 - 사이트가 하위 폴더(`/pro-event/`)에 있어서, 글 JSON 안의 주소는 저장소 루트 기준(`/quote.html`, `/assets/img/…`)으로 쓰고 `build-blog.mjs` 가 페이지 깊이에 맞는 상대 주소(`../../quote.html`)로 바꾼다. 블로그 페이지의 머리글 · 바닥글 · `robots` 는 `index.html` 에서 빌려 오므로 대문이 noindex 면 블로그도 noindex 다(도메인 연결 때 대문만 고치고 다시 만들면 된다).
 

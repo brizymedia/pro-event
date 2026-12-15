@@ -12,7 +12,7 @@
  * (HD기획 scripts/build-blog.mjs 를 프로이벤트에 맞게 옮긴 것)
  *
  * 프로이벤트만의 차이
- *   - 사이트가 하위 폴더(https://brizymedia.github.io/pro-event/)에 있다. 글 JSON 의 주소는 저장소 루트 기준(/quote.html)으로 쓰고,
+ *   - 사이트가 하위 폴더(https://pro-sound.co.kr/)에 있다. 글 JSON 의 주소는 저장소 루트 기준(/quote.html)으로 쓰고,
  *     여기서 페이지 깊이에 맞는 상대 주소(../../quote.html)로 바꾼다.
  *   - 머리 · 머리글 · 바닥글은 tools/make_pages.py 처럼 index.html 에서 빌려 온다 → 메뉴 · 폰 메뉴 · 바닥글 · robots(noindex) 가 대문과 같다.
  *     index.html 을 고치면 python tools/make_pages.py 와 이 스크립트를 다시 돌린다.
@@ -23,7 +23,7 @@ import { readFileSync, readdirSync, writeFileSync, mkdirSync, rmSync, existsSync
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const SITE = 'https://brizymedia.github.io/pro-event';
+export const SITE = 'https://pro-sound.co.kr';
 export const BRAND = '프로이벤트';
 const TEL = '02-457-8262';
 const TEL_M = '010-3999-8262';
@@ -140,7 +140,7 @@ function 틀(ROOT) {
   top = top.replace(/<div class="curtain"[^>]*>[\s\S]*?<i class="bar"><\/i>\s*<\/div>\n/, '');
   top = top.replace(/href="#(?!top")([a-z]+)"/g, 'href="index.html#$1"');
   top = top.replace('<a class="logo" href="#top"', '<a class="logo" href="index.html"');
-  top = top.replace('<meta property="og:image"', '<link rel="canonical" href="">\n<meta property="og:url" content="">\n<meta property="og:image"');
+  if (!top.includes('rel="canonical"')) top = top.replace('<meta property="og:image"', '<link rel="canonical" href="">\n<meta property="og:url" content="">\n<meta property="og:image"');
   top = top.replace(/(<nav class="menu"[^>]*>[\s\S]*?)<a href="blog\/">/, '$1<a href="blog/" class="act" aria-current="page">');
   bottom = bottom.replace(/\n<!-- 라이트박스 -->[\s\S]*?<\/div>\n/, '\n');
   return { top, bottom };

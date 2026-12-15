@@ -11,7 +11,7 @@
 import os, re, html, datetime
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = 'https://brizymedia.github.io/pro-event/'
+BASE = 'https://pro-sound.co.kr/'
 BLOG = 'https://blog.naver.com/pro_event/'
 YOUTUBE = 'https://www.youtube.com/watch?v='
 TEL, TEL_M = '02-457-8262', '010-3999-8262'
@@ -92,7 +92,8 @@ def shell():
     top = re.sub(r'href="#(?!top")([a-z]+)"', r'href="index.html#\1"', top)
     top = top.replace('<a class="logo" href="#top"', '<a class="logo" href="index.html"')
     # 대문에 없는 canonical · og:url 자리
-    top = top.replace('<meta property="og:image"', '<link rel="canonical" href="">\n<meta property="og:url" content="">\n<meta property="og:image"', 1)
+    if 'rel="canonical"' not in top:
+        top = top.replace('<meta property="og:image"', '<link rel="canonical" href="">\n<meta property="og:url" content="">\n<meta property="og:image"', 1)
     bottom = re.sub(r'\n<!-- 라이트박스 -->.*?</div>\n', '\n', bottom, count=1, flags=re.S)
     return top, bottom
 

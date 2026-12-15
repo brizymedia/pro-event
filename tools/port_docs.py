@@ -26,7 +26,7 @@ ADDR_S   = '서울시 강남구 역삼동 778-3'
 TEL      = '02-457-8262'
 EMAIL    = 'pro-event@daum.net'                     # 대표 메일 — 계약서(KB-20260906-209) 기준
 REPO     = 'brizymedia/pro-event'
-HOME     = 'https://brizymedia.github.io/pro-event'
+HOME     = 'https://pro-sound.co.kr'
 CODE_PRE = 'PR-'                                    # 계약 번호 앞글자
 BLOG     = 'https://blog.naver.com/pro_event'
 
@@ -35,7 +35,7 @@ CONTRACT_URL = 'https://script.google.com/macros/s/AKfycbxRVcKWlhn8f3MansjmczcSK
 GALLERY_URL  = 'https://script.google.com/macros/s/AKfycbzPv-ZoZVhBWVabYWhdsm1vZ39mFBe8UfhoxDkwgnrEHSbZKodJE4t9lkuI3yqI5OZr/exec'   # 비밀번호는 서버 속성에만
 
 LOGO_FILE = 'assets/img/favicon.svg'                # 머리글에 쓰는 네모 마크
-MAIL_LOGO = 'https://brizymedia.github.io/pro-event/assets/img/logo.png'   # 메일 머리(어두운 바탕용 가로 로고, 흰 글씨 PNG)
+MAIL_LOGO = 'https://pro-sound.co.kr/assets/img/logo.png'   # 메일 머리(어두운 바탕용 가로 로고, 흰 글씨 PNG)
 STAMP     = 'assets/img/stamp-pro.png'              # 대표 인감(투명 PNG). 파일이 없으면 「(인)」 자리만
 
 # 색: 큰길이벤트 주황 → 이 회사 색 (앞 = 큰길 원래 색, 뒤 = 이 회사 색: 잉크 #06070B · 코발트 #2F6BFF · 시안 #19D3FF)
