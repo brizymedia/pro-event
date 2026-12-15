@@ -310,6 +310,9 @@ def quote_extra(s):
     s = re.sub(r'<title>[^<]*</title>', '<title>' + QUOTE_TITLE + '</title>', s, count=1)
     s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="' + QUOTE_DESC + '">', s, count=1)
     # 손님용 견적서는 검색에 나와도 되지만, 관리자 화면 주소가 같아 큰길이벤트처럼 noindex 를 두지 않는다
+    # 대표 주소 — ?admin=1 · 견적 코드가 붙은 주소가 따로 색인되지 않게 (2026-12-15)
+    if 'rel="canonical"' not in s:
+        s = s.replace('<meta name="robots"', '<link rel="canonical" href="' + HOME.rstrip('/') + '/quote.html">\n<meta name="robots"', 1)
     return s
 
 
